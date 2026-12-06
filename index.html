@@ -326,32 +326,32 @@ a.card:focus-visible{outline:3px solid #000000;outline-offset:3px}
     <div class="grouphead rv"><h3>Autonomous Agents &amp; Open-Source Systems</h3><span>// hermes agent, cli packages &amp; multi-agent architectures</span></div>
     <div class="cards mono1">
       <div class="card feat rv">
-        <div class="badge" style="background:#FFF0F2;color:#FF385C;border-color:#FF385C">ADVERSARIAL SIM · v1.1.0 ✦</div>
+        <div class="badge" style="background:#FFF0F2;color:#FF385C;border-color:#FF385C">EVAL HARNESS · v3.0.0 ✦</div>
         <div class="inner">
           <div>
             <span class="idx">07</span>
-            <h4>Critic-Refine · Autonomous Agent Committee</h4>
-            <p>A production-grade 3-tier adversarial verification skill (Generator, Polymorphic Critic, Judge) for Hermes Agent. Features dense logical blueprinting, Zero-Context Blind Audits via isolated sub-agents, and a strict deductive anti-sycophancy rubric.</p>
-            <div class="tags"><span class="tag">Hermes Agent</span><span class="tag">Zero-Context Blind Audit</span><span class="tag">Deductive Scoring</span><span class="tag">SecOps &amp; QA</span></div>
-            <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a href="work/critic-refine.html" class="btn primary mag" style="padding:8px 18px;font-size:.82rem">Read case study →</a><a href="https://github.com/manny-ruesch/critic-refine-skill" target="_blank" rel="noopener" class="btn mag" style="padding:8px 16px;font-size:.82rem">GitHub Repo (v1.1.0) ↗</a></div>
+            <h4>Critic-Refine v3.0.0 · Verification Skill &amp; 22-Task Eval Harness</h4>
+            <p>A 35-line tool-grounded verification skill (Claude Code, Cursor, Hermes, OpenCode) paired with a zero-dependency 22-task agentic benchmark harness (208 live runs, 38/38 unit tests). Enforces observed Verification Ledgers, wrong-file negative controls, and forensic Transport-Skew statistical separation.</p>
+            <div class="tags"><span class="tag">35-Line SKILL.md</span><span class="tag">22-Task Eval Harness</span><span class="tag">0 Dependencies</span><span class="tag">McNemar &amp; Fisher</span><span class="tag">Claude Code · Cursor</span></div>
+            <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a href="work/critic-refine.html" class="btn primary mag" style="padding:8px 18px;font-size:.82rem">Read v3.0.0 case study →</a><a href="https://github.com/manny-ruesch/critic-refine-skill/releases/tag/v3.0.0" target="_blank" rel="noopener" class="btn mag" style="padding:8px 16px;font-size:.82rem">GitHub Release v3.0.0 ↗</a></div>
           </div>
           <div class="pipeline-diagram">
             <div class="step">
-              <span class="step-num">01 · PHASE 1</span>
-              <span class="step-title">Generator</span>
-              <span class="step-desc">Dense Blueprint v1</span>
+              <span class="step-num">01 · SKILL &amp; ADAPTERS</span>
+              <span class="step-title">SKILL.md (35L)</span>
+              <span class="step-desc">Zero-Drift Claude &amp; Cursor</span>
             </div>
             <div class="arrow">→</div>
             <div class="step critic-step">
-              <span class="step-num">02 · PHASE 2</span>
-              <span class="step-title">Polymorphic Critic</span>
-              <span class="step-desc">&ge;3 Flaws + Blind Audit</span>
+              <span class="step-num">02 · SANDBOX RUNNER</span>
+              <span class="step-title">T0 vs T1 Loop</span>
+              <span class="step-desc">Raw Tags + tool_log Gate</span>
             </div>
             <div class="arrow">→</div>
             <div class="step judge-step">
-              <span class="step-num">03 · PHASE 3</span>
-              <span class="step-title">Judge Arbitrator</span>
-              <span class="step-desc">Dry-run &amp; Deductive Score</span>
+              <span class="step-num">03 · FORENSIC STATS</span>
+              <span class="step-title">summarize.py</span>
+              <span class="step-desc">Valid-Run &amp; Transport-Skew</span>
             </div>
           </div>
         </div>
